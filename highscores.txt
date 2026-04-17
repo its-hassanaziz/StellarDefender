@@ -1,0 +1,24 @@
+Ali 260 Rookie
+Hassan 3830 Veteran
+Hassan 1780 Fighter
+Hassan 1860 Fighter
+Noman 1520 Fighter
+Talha 4260 Veteran
+Hassan 220 Rookie
+Hassan 5320 Master
+Hassan 0 Rookie
+Noman 1960 Fighter
+Hassan 520 Novice
+Rehan 0 Rookie
+Rehan 0 Rookie
+Hassan 450 Rookie
+Hassan 330 Rookie
+Hassan 230 Rookie
+
+Hassan 30 Rookie
+Hassan 0 Rookie
+Hassan 10 Rookie
+Hassan 30 Rookie
+Hassan 1100 Novice
+Hassan 0 Rookie
+Hassan 24340 Legend

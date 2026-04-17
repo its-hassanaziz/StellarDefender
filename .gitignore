@@ -1,0 +1,35 @@
+# Visual Studio cache and local settings
+.vs/
+.vscode/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Python virtual environment
+.venv/
+
+# Build output directories
+Debug/
+Release/
+x64/
+StellarDefender/x64/
+StellarDefender/Debug/
+
+# Build and intermediate files
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.recipe
+*.lastbuildstate
+*.log
+*.ipch
+
+# MSBuild generated files
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cachefile
